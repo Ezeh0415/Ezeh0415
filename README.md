@@ -46,7 +46,7 @@ More projects and experiments are on my profile: https://github.com/Ezeh0415?tab
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/ezeanwe-chigozie-49b78a260
+- LinkedIn: www.linkedin.com/in/godwin-chigozie-ezeanwe-2b557a457
 - Portfolio: https://github.com/Ezeh0415/Ezeh0415/blob/main/Resume.pdf
 - GitHub: https://github.com/Ezeh0415
 - Email: Ezeanwechigozie@gmail.com
