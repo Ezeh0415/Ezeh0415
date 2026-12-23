@@ -4,7 +4,7 @@ Self-taught backend developer focused on Node.js and TypeScript. I build APIs wi
 
 - Remote / Nigeria (WAT) - open to remote junior backend and internship opportunities
 - Portfolio: https://github.com/Ezeh0415/Ezeh0415/blob/main/Resume.pdf
-- LinkedIn: https://www.linkedin.com/in/ezeanwe-chigozie-49b78a260
+- LinkedIn: https://www.linkedin.com/in/godwin-chigozie-ezeanwe-2b557a457
 
 ## Tech I am building with
 
